@@ -1,6 +1,6 @@
 Independent fan work. No endorsement or affiliation is implied.
 Names and trademarks belong to their respective owners.
-Inspired by a famous TV series we're not affiliated with. We borrowed the transport system and the rough city layout and shape, and rebuilt it all.
+This fan project takes inspiration from television science fiction. The Community Edition uses an independently constructed deck with its own waterfront and district layout.
 
 This edition uses code-built geometry, a project-drawn emblem, geometric
 glyphs, locally generated procedural surfaces and sky, and synthesized

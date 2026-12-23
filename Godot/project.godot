@@ -2,16 +2,16 @@
 config_version=5
 
 [application]
-config/name="Star City | S-02"
+config/name="Star City"
 config/version="0.2.2"
-config/description="Star City security room example. Independent fan work. No endorsement or affiliation is implied. Names and trademarks belong to their respective owners."
-run/main_scene="res://room_preview.tscn"
+config/description="Star City • Community Edition. Independent fan work. No endorsement or affiliation is implied. Names and trademarks belong to their respective owners."
+run/main_scene="res://city.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/bg_color=Color(0.008,0.033,0.057,1)
 boot_splash/show_image=false
 config/icon="res://assets/seal.svg"
 config/use_custom_user_dir=true
-config/custom_user_dir_name="StarCitySourceExample"
+config/custom_user_dir_name="StarCityCommunity022"
 
 [display]
 window/size/viewport_width=1600

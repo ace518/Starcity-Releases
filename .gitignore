@@ -9,13 +9,3 @@
 *.log
 .DS_Store
 Thumbs.db
-
-# Game-specific world data is intentionally outside this source distribution.
-/Godot/data/waterfront.json
-/Godot/data/massing.json
-/Godot/data/wayfinding.json
-/Godot/data/terrace.json
-/Godot/data/districts.json
-/Godot/assets/branch_relief.res
-/Godot/assets/quays.res
-/Godot/assets/daylight.res

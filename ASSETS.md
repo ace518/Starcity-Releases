@@ -6,7 +6,7 @@ This covers original creative contributions in `Godot/assets/` and `Godot/data/`
 
 ## Credit example
 
-> Star City v0.2.2 by the Star City contributors, © 2026. [Source](https://github.com/ace518/Starcity-Releases/tree/v0.2.2-source) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Star City v0.2.2 by the Star City contributors, © 2026. [Source](https://github.com/ace518/Starcity-Releases/tree/v0.2.2-city) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 If you modify assets, indicate what you changed. Keep applicable notices and attribution. Do not imply endorsement.
 
