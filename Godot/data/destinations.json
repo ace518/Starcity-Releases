@@ -1,0 +1,427 @@
+{
+ "stair_ne": {
+  "title": "Lower terrace, northeast stair",
+  "level": "City",
+  "under_construction": false
+ },
+ "stair_e": {
+  "title": "Lower terrace, east stair",
+  "level": "City",
+  "under_construction": false
+ },
+ "plaza": {
+  "title": "Central spire plaza",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "control": {
+  "title": "Control chair room",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "gate": {
+  "title": "Gate Room",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "core": {
+  "title": "Power core",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "transit": {
+  "title": "Transporter",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "west": {
+  "title": "Expedition quarters",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "east": {
+  "title": "Utilities",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "archive": {
+  "title": "Builder archives",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "med": {
+  "title": "Infirmary",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "sky": {
+  "title": "Crown observatory",
+  "level": "Crown",
+  "under_construction": true
+ },
+ "command": {
+  "title": "Fathom command",
+  "level": "Fathom",
+  "under_construction": true
+ },
+ "storage": {
+  "title": "Fathom storage",
+  "level": "Fathom",
+  "under_construction": true
+ },
+ "reef": {
+  "title": "Reef laboratory",
+  "level": "Fathom",
+  "under_construction": true
+ },
+ "rise": {
+  "title": "Spire lift  /  City",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "rise_top": {
+  "title": "Spire lift  /  Crown",
+  "level": "Crown",
+  "under_construction": true
+ },
+ "drop": {
+  "title": "Fathom lift  /  City",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "drop_lower": {
+  "title": "Fathom lift  /  Lower",
+  "level": "Fathom",
+  "under_construction": true
+ },
+ "terrace": {
+  "title": "Spire terrace",
+  "level": "City",
+  "under_construction": true
+ },
+ "pier_se": {
+  "title": "Southeast pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "pier_e": {
+  "title": "East pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "pier_ne": {
+  "title": "Northeast pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "pier_nw": {
+  "title": "Northwest pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "pier_w": {
+  "title": "West pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "pier_sw": {
+  "title": "Southwest pier",
+  "level": "City",
+  "under_construction": false
+ },
+ "xenolab_lift": {
+  "title": "Bioscience lift  /  City",
+  "level": "Science",
+  "under_construction": true
+ },
+ "xenolab_lift_up": {
+  "title": "Bioscience lift  /  Upper",
+  "level": "Science",
+  "under_construction": true
+ },
+ "stellar_lift": {
+  "title": "Astronomy lift  /  City",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "stellar_lift_up": {
+  "title": "Astronomy lift  /  Upper",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "flight_lift": {
+  "title": "Flight lift  /  City",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "flight_lift_up": {
+  "title": "Flight lift  /  Upper",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "clinic": {
+  "title": "Recovery suites",
+  "level": "Science",
+  "under_construction": true
+ },
+ "botany": {
+  "title": "Botanical conservatory",
+  "level": "Science",
+  "under_construction": true
+ },
+ "tidal": {
+  "title": "Tidal research",
+  "level": "Science",
+  "under_construction": true
+ },
+ "xenolab": {
+  "title": "Bioscience tower",
+  "level": "Science",
+  "under_construction": true
+ },
+ "canopy": {
+  "title": "Canopy laboratory",
+  "level": "Science",
+  "under_construction": true
+ },
+ "weather": {
+  "title": "Weather station",
+  "level": "Science",
+  "under_construction": true
+ },
+ "tissue": {
+  "title": "Culture laboratory",
+  "level": "Science",
+  "under_construction": true
+ },
+ "post": {
+  "title": "Dispatch centre",
+  "level": "Operations",
+  "under_construction": true
+ },
+ "stores": {
+  "title": "Supply exchange",
+  "level": "Operations",
+  "under_construction": true
+ },
+ "com": {
+  "title": "Communications",
+  "level": "Operations",
+  "under_construction": true
+ },
+ "radar": {
+  "title": "Signal analysis",
+  "level": "Operations",
+  "under_construction": true
+ },
+ "library": {
+  "title": "Translation lab",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "council": {
+  "title": "Council chamber",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "mission": {
+  "title": "Mission planning",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "stellar": {
+  "title": "Astrometrics tower",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "stars": {
+  "title": "Stellar observatory",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "probe": {
+  "title": "Probe laboratory",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "stellar2": {
+  "title": "Stellar cartography",
+  "level": "Exploration",
+  "under_construction": true
+ },
+ "sentry": {
+  "title": "Watch office",
+  "level": "Defence",
+  "under_construction": true
+ },
+ "armory": {
+  "title": "Drone armoury",
+  "level": "Defence",
+  "under_construction": true
+ },
+ "training": {
+  "title": "Training hall",
+  "level": "Defence",
+  "under_construction": true
+ },
+ "shield": {
+  "title": "Shield control",
+  "level": "Defence",
+  "under_construction": true
+ },
+ "repair": {
+  "title": "Aircraft workshop",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "fighter": {
+  "title": "Flight school",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "hangar": {
+  "title": "Skiff bay",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "flight": {
+  "title": "Flight tower",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "traffic": {
+  "title": "Flight control",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "hangar2": {
+  "title": "Engine workshop",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "ready": {
+  "title": "Pilot briefing",
+  "level": "Flight",
+  "under_construction": true
+ },
+ "study": {
+  "title": "Reading room",
+  "level": "Habitat",
+  "under_construction": true
+ },
+ "gym": {
+  "title": "Athletics",
+  "level": "Habitat",
+  "under_construction": true
+ },
+ "suite": {
+  "title": "Officer quarters",
+  "level": "Habitat",
+  "under_construction": true
+ },
+ "cafe": {
+  "title": "Ocean dining hall",
+  "level": "Habitat",
+  "under_construction": true
+ },
+ "guest": {
+  "title": "Visitor quarters",
+  "level": "Habitat",
+  "under_construction": true
+ },
+ "transfer": {
+  "title": "Tower concourse",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "gate_lift": {
+  "title": "Gate Room lift",
+  "level": "Spire",
+  "under_construction": true
+ },
+ "gate_lift_up": {
+  "title": "Concourse lift",
+  "level": "Gate Room",
+  "under_construction": true
+ },
+ "ops": {
+  "title": "Gate operations",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "director": {
+  "title": "Director’s office",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "briefing": {
+  "title": "Briefing room",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "balcony": {
+  "title": "Command balcony",
+  "level": "Gate Room",
+  "under_construction": true
+ },
+ "west_terrace": {
+  "title": "West terrace",
+  "level": "Gate Room",
+  "under_construction": true
+ },
+ "east_terrace": {
+  "title": "East terrace",
+  "level": "Gate Room",
+  "under_construction": true
+ },
+ "skiff_stair": {
+  "title": "Skiff Bay stairs",
+  "level": "Gate Room",
+  "under_construction": true
+ },
+ "skiff": {
+  "title": "Skiff Bay",
+  "level": "Flight Decks",
+  "under_construction": true
+ },
+ "skiff_gallery": {
+  "title": "Upper berths",
+  "level": "Flight Decks",
+  "under_construction": true
+ },
+ "skiff_stairs": {
+  "title": "Launch tower stairs",
+  "level": "Flight Decks",
+  "under_construction": true
+ },
+ "skiff_service": {
+  "title": "Service deck",
+  "level": "Flight Decks",
+  "under_construction": true
+ },
+ "skywalk": {
+  "title": "Skywalk",
+  "level": "Flight Decks",
+  "under_construction": true
+ },
+ "circ_gallery": {
+  "title": "Side gallery",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "circ_catwalk": {
+  "title": "Command catwalk",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "circ_s01": {
+  "title": "First spire floor",
+  "level": "Gate Room",
+  "under_construction": false
+ },
+ "gatemed": {
+  "title": "Gate medical",
+  "level": "Gate Room",
+  "under_construction": false
+ }
+}

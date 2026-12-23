@@ -1,0 +1,245 @@
+{
+ "note": "Editable. Heights and uses are proposals. S-04 and S-06 are the existing lab and power stops. S-51 and S-52 fall inside the ground junction (double height) and are left out.",
+ "floors": [
+  {
+   "id": "S-01",
+   "y": 285.795,
+   "use": "engineering"
+  },
+  {
+   "id": "S-02",
+   "y": 280.29,
+   "use": "security"
+  },
+  {
+   "id": "S-03",
+   "y": 274.785,
+   "use": "briefing"
+  },
+  {
+   "id": "S-05",
+   "y": 263.775,
+   "use": "administration"
+  },
+  {
+   "id": "S-07",
+   "y": 252.765,
+   "use": "engineering"
+  },
+  {
+   "id": "S-08",
+   "y": 247.26,
+   "use": "security"
+  },
+  {
+   "id": "S-09",
+   "y": 241.755,
+   "use": "briefing"
+  },
+  {
+   "id": "S-10",
+   "y": 236.25,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-11",
+   "y": 230.745,
+   "use": "administration"
+  },
+  {
+   "id": "S-12",
+   "y": 225.24,
+   "use": "research"
+  },
+  {
+   "id": "S-13",
+   "y": 219.735,
+   "use": "engineering"
+  },
+  {
+   "id": "S-14",
+   "y": 214.23,
+   "use": "security"
+  },
+  {
+   "id": "S-15",
+   "y": 208.725,
+   "use": "briefing"
+  },
+  {
+   "id": "S-16",
+   "y": 203.22,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-17",
+   "y": 197.715,
+   "use": "administration"
+  },
+  {
+   "id": "S-18",
+   "y": 192.21,
+   "use": "research"
+  },
+  {
+   "id": "S-19",
+   "y": 186.705,
+   "use": "engineering"
+  },
+  {
+   "id": "S-20",
+   "y": 181.2,
+   "use": "security"
+  },
+  {
+   "id": "S-21",
+   "y": 175.695,
+   "use": "briefing"
+  },
+  {
+   "id": "S-22",
+   "y": 170.19,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-23",
+   "y": 164.685,
+   "use": "administration"
+  },
+  {
+   "id": "S-24",
+   "y": 159.18,
+   "use": "research"
+  },
+  {
+   "id": "S-25",
+   "y": 153.675,
+   "use": "engineering"
+  },
+  {
+   "id": "S-26",
+   "y": 148.17,
+   "use": "security"
+  },
+  {
+   "id": "S-27",
+   "y": 142.665,
+   "use": "briefing"
+  },
+  {
+   "id": "S-28",
+   "y": 137.16,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-29",
+   "y": 131.655,
+   "use": "administration"
+  },
+  {
+   "id": "S-30",
+   "y": 126.15,
+   "use": "research"
+  },
+  {
+   "id": "S-31",
+   "y": 120.645,
+   "use": "engineering"
+  },
+  {
+   "id": "S-32",
+   "y": 115.14,
+   "use": "security"
+  },
+  {
+   "id": "S-33",
+   "y": 109.635,
+   "use": "briefing"
+  },
+  {
+   "id": "S-34",
+   "y": 104.13,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-35",
+   "y": 98.625,
+   "use": "administration"
+  },
+  {
+   "id": "S-36",
+   "y": 93.12,
+   "use": "research"
+  },
+  {
+   "id": "S-37",
+   "y": 87.615,
+   "use": "engineering"
+  },
+  {
+   "id": "S-38",
+   "y": 82.11,
+   "use": "security"
+  },
+  {
+   "id": "S-39",
+   "y": 76.605,
+   "use": "briefing"
+  },
+  {
+   "id": "S-40",
+   "y": 71.1,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-41",
+   "y": 65.595,
+   "use": "administration"
+  },
+  {
+   "id": "S-42",
+   "y": 60.09,
+   "use": "research"
+  },
+  {
+   "id": "S-43",
+   "y": 54.585,
+   "use": "engineering"
+  },
+  {
+   "id": "S-44",
+   "y": 49.08,
+   "use": "security"
+  },
+  {
+   "id": "S-45",
+   "y": 43.575,
+   "use": "briefing"
+  },
+  {
+   "id": "S-46",
+   "y": 38.07,
+   "use": "maintenance"
+  },
+  {
+   "id": "S-47",
+   "y": 32.565,
+   "use": "administration"
+  },
+  {
+   "id": "S-48",
+   "y": 27.06,
+   "use": "research"
+  },
+  {
+   "id": "S-49",
+   "y": 21.555,
+   "use": "engineering"
+  },
+  {
+   "id": "S-50",
+   "y": 16.05,
+   "use": "security"
+  }
+ ]
+}

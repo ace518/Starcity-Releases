@@ -1,0 +1,54 @@
+{
+ "armory": {
+  "profile": "cutaway",
+  "rise": 3.4
+ },
+ "cafe": {
+  "profile": "terrace",
+  "rise": 6.2
+ },
+ "com": {
+  "profile": "cutaway",
+  "rise": 10.5
+ },
+ "guest": {
+  "profile": "cutaway",
+  "rise": 4.6
+ },
+ "gym": {
+  "profile": "cutaway",
+  "rise": 8.0
+ },
+ "post": {
+  "profile": "terrace",
+  "rise": 3.4
+ },
+ "radar": {
+  "profile": "paired",
+  "rise": 6.2
+ },
+ "sentry": {
+  "profile": "terrace",
+  "rise": 10.5
+ },
+ "shield": {
+  "profile": "terrace",
+  "rise": 4.6
+ },
+ "stores": {
+  "profile": "paired",
+  "rise": 8.0
+ },
+ "study": {
+  "profile": "terrace",
+  "rise": 3.4
+ },
+ "suite": {
+  "profile": "paired",
+  "rise": 6.2
+ },
+ "training": {
+  "profile": "paired",
+  "rise": 10.5
+ }
+}

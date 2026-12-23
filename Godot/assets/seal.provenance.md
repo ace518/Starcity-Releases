@@ -1,0 +1,1 @@
+`seal.svg`: drawn 2026-12-20 by Atlantis Sonnet (Claude), hand-written SVG from basic shapes (rounded square, ring, triangle, two lines). No source image, tracing, font or third-party asset. It replaces the earlier emblem of unconfirmed origin. No trademark search was done.

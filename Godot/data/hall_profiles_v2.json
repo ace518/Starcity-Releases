@@ -1,0 +1,471 @@
+{
+ "armory": {
+  "name": "tapered blast hood",
+  "function": "Drone magazine: the upper mass narrows as it rises, like a blast hood over the ammunition bays.",
+  "batch": 1,
+  "rise": 3.4,
+  "masses": [
+   {
+    "n": "hood",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "top": 1.0,
+    "taper": 0.62
+   }
+  ],
+  "footprint_m": [
+   16.74,
+   9.28
+  ],
+  "max_top_m": 3.4
+ },
+ "cafe": {
+  "name": "sea terrace steps",
+  "function": "Ocean dining: three bands step down toward the sea so each row of tables looks past the one behind.",
+  "batch": 1,
+  "rise": 6.2,
+  "masses": [
+   {
+    "n": "landward band",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     0.0
+    ],
+    "top": 1.0
+   },
+   {
+    "n": "middle band",
+    "rect": [
+     -0.5,
+     0.0,
+     0.5,
+     0.25
+    ],
+    "top": 0.6
+   },
+   {
+    "n": "seaward band",
+    "rect": [
+     -0.5,
+     0.25,
+     0.5,
+     0.5
+    ],
+    "top": 0.3
+   }
+  ],
+  "footprint_m": [
+   22.32,
+   12.18
+  ],
+  "max_top_m": 6.2
+ },
+ "com": {
+  "name": "twin mast blocks",
+  "function": "Communications: two tall tapered spines with a clear gap for antenna runs between them.",
+  "batch": 1,
+  "rise": 10.5,
+  "masses": [
+   {
+    "n": "west spine",
+    "rect": [
+     -0.5,
+     -0.5,
+     -0.12,
+     0.5
+    ],
+    "top": 1.0,
+    "taper": 0.8
+   },
+   {
+    "n": "east spine",
+    "rect": [
+     0.12,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "top": 0.7,
+    "taper": 0.9
+   }
+  ],
+  "footprint_m": [
+   19.22,
+   12.18
+  ],
+  "max_top_m": 10.5
+ },
+ "guest": {
+  "name": "L lodge with corner tower",
+  "function": "Visitor quarters: a low lodge wing with one taller corner tower for the guest rooms that face out.",
+  "batch": 1,
+  "rise": 4.6,
+  "masses": [
+   {
+    "n": "lodge",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     0.2
+    ],
+    "top": 0.7
+   },
+   {
+    "n": "corner tower",
+    "rect": [
+     0.2,
+     0.2,
+     0.5,
+     0.5
+    ],
+    "top": 1.0,
+    "taper": 0.85
+   }
+  ],
+  "footprint_m": [
+   17.98,
+   11.6
+  ],
+  "max_top_m": 4.6
+ },
+ "gym": {
+  "name": "open court U",
+  "function": "Athletics: two tall arms wrap an open court that faces landward; a lower bar closes the sea side.",
+  "batch": 1,
+  "rise": 8.0,
+  "masses": [
+   {
+    "n": "west arm",
+    "rect": [
+     -0.5,
+     -0.5,
+     -0.25,
+     0.5
+    ],
+    "top": 1.0
+   },
+   {
+    "n": "east arm",
+    "rect": [
+     0.25,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "top": 1.0
+   },
+   {
+    "n": "sea bar",
+    "rect": [
+     -0.25,
+     0.1,
+     0.25,
+     0.5
+    ],
+    "top": 0.6
+   }
+  ],
+  "footprint_m": [
+   19.84,
+   8.12
+  ],
+  "max_top_m": 8.0
+ },
+ "post": {
+  "name": "dispatch relay ridge",
+  "function": "Dispatch centre: a long low ridge carries the relay line, with two short stubs at the ends for the desk stairs.",
+  "batch": 2,
+  "rise": 3.4,
+  "masses": [
+   {
+    "n": "ridge",
+    "rect": [
+     -0.5,
+     -0.2,
+     0.5,
+     0.2
+    ],
+    "top": 1.0
+   },
+   {
+    "n": "west stub",
+    "rect": [
+     -0.5,
+     -0.5,
+     -0.3,
+     -0.2
+    ],
+    "top": 0.5
+   },
+   {
+    "n": "east stub",
+    "rect": [
+     0.3,
+     0.2,
+     0.5,
+     0.5
+    ],
+    "top": 0.5
+   }
+  ],
+  "footprint_m": [
+   15.5,
+   8.7
+  ],
+  "max_top_m": 3.4
+ },
+ "radar": {
+  "name": "dish housings, offset",
+  "function": "Signal analysis: a tall tapered housing for the main dish and a lower offset housing for the receiver array.",
+  "batch": 2,
+  "rise": 6.2,
+  "masses": [
+   {
+    "n": "main housing",
+    "rect": [
+     -0.5,
+     -0.5,
+     -0.06,
+     0.5
+    ],
+    "top": 1.0,
+    "taper": 0.45
+   },
+   {
+    "n": "receiver housing",
+    "rect": [
+     0.06,
+     0.0,
+     0.5,
+     0.5
+    ],
+    "top": 0.6,
+    "taper": 0.6
+   }
+  ],
+  "footprint_m": [
+   17.98,
+   12.76
+  ],
+  "max_top_m": 6.2
+ },
+ "sentry": {
+  "name": "centred watch spire",
+  "function": "Watch office: three stacked tiers narrow to a crown so the watch sees all four sides.",
+  "batch": 2,
+  "rise": 10.5,
+  "masses": [
+   {
+    "n": "base tier",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "top": 0.35
+   },
+   {
+    "n": "middle tier",
+    "rect": [
+     -0.3,
+     -0.3,
+     0.3,
+     0.3
+    ],
+    "top": 0.7
+   },
+   {
+    "n": "crown",
+    "rect": [
+     -0.25,
+     -0.2,
+     0.25,
+     0.2
+    ],
+    "top": 1.0
+   }
+  ],
+  "footprint_m": [
+   16.12,
+   8.12
+  ],
+  "max_top_m": 10.5
+ },
+ "shield": {
+  "name": "slab with prow",
+  "function": "Shield control: a heavy low slab over the control floor, with a tall prow on the sea side that houses the emitter mast.",
+  "batch": 2,
+  "rise": 4.6,
+  "masses": [
+   {
+    "n": "slab",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.3,
+     0.5
+    ],
+    "top": 0.45,
+    "chamfer": 0.1
+   },
+   {
+    "n": "prow",
+    "rect": [
+     0.3,
+     -0.5,
+     0.5,
+     0.1
+    ],
+    "top": 1.0,
+    "taper": 0.8
+   }
+  ],
+  "footprint_m": [
+   24.18,
+   12.76
+  ],
+  "max_top_m": 4.6
+ },
+ "stores": {
+  "name": "T-plan exchange",
+  "function": "Supply exchange: a low front bar for the loading counters and a taller stem behind it for the racked stock.",
+  "batch": 3,
+  "rise": 8.0,
+  "masses": [
+   {
+    "n": "front bar",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     -0.05
+    ],
+    "top": 0.55
+   },
+   {
+    "n": "stem",
+    "rect": [
+     -0.2,
+     -0.05,
+     0.2,
+     0.5
+    ],
+    "top": 1.0,
+    "taper": 0.9
+   }
+  ],
+  "footprint_m": [
+   23.56,
+   11.02
+  ],
+  "max_top_m": 8.0
+ },
+ "study": {
+  "name": "reading wing with tall end",
+  "function": "Reading room: a long low wing for the reading tables, with one tall end for the archive stacks.",
+  "batch": 3,
+  "rise": 3.4,
+  "masses": [
+   {
+    "n": "long wing",
+    "rect": [
+     -0.5,
+     0.0,
+     0.5,
+     0.5
+    ],
+    "top": 0.7
+   },
+   {
+    "n": "tall end",
+    "rect": [
+     -0.5,
+     -0.5,
+     -0.2,
+     0.0
+    ],
+    "top": 1.0
+   }
+  ],
+  "footprint_m": [
+   16.74,
+   9.28
+  ],
+  "max_top_m": 3.4
+ },
+ "suite": {
+  "name": "offset slabs",
+  "function": "Officer quarters: two slabs offset diagonally, so each suite row gets its own sea view.",
+  "batch": 3,
+  "rise": 6.2,
+  "masses": [
+   {
+    "n": "north slab",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.2,
+     0.0
+    ],
+    "top": 1.0
+   },
+   {
+    "n": "south slab",
+    "rect": [
+     -0.2,
+     0.0,
+     0.5,
+     0.5
+    ],
+    "top": 0.7
+   }
+  ],
+  "footprint_m": [
+   23.56,
+   12.76
+  ],
+  "max_top_m": 6.2
+ },
+ "training": {
+  "name": "clerestory hall",
+  "function": "Training hall: a low box for the floor, with a tall central clerestory that brings daylight down the length.",
+  "batch": 3,
+  "rise": 10.5,
+  "masses": [
+   {
+    "n": "hall box",
+    "rect": [
+     -0.5,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "top": 0.45
+   },
+   {
+    "n": "clerestory",
+    "rect": [
+     -0.1,
+     -0.4,
+     0.1,
+     0.4
+    ],
+    "top": 1.0,
+    "taper": 0.9
+   }
+  ],
+  "footprint_m": [
+   21.7,
+   12.76
+  ],
+  "max_top_m": 10.5
+ }
+}

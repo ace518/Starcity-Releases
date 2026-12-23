@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "homecoming",
+  "title": "Homecoming",
+  "brief": "Carry a copy of the city’s shield telemetry to Earth Command and verify the return link.",
+  "steps": [
+    {
+      "event": "enter",
+      "room": "core",
+      "text": "Visit the power core to collect shield telemetry."
+    },
+    {
+      "event": "dial",
+      "text": "Dial Earth from the gate console."
+    },
+    {
+      "event": "enter",
+      "room": "earth_command",
+      "text": "Walk through the active gate to Earth Command."
+    },
+    {
+      "event": "handoff",
+      "room": "earth_command",
+      "text": "Deliver the recording at the operations terminal behind the glass."
+    },
+    {
+      "event": "returned",
+      "room": "gate",
+      "text": "Walk up the ramp and through the return connection."
+    }
+  ]
+}
